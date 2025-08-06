@@ -1,0 +1,51 @@
+<div
+    class="px-5 pt-1 pb-6 bg-gradient-to-b from-[#000000] to-[#000000cc] max-w-full w-[400px] mx-auto shadow-[0px_1px_2px_#ffffff70] shadow-white rounded">
+    <form action="#">
+        <div>
+            <p class="text-[#FFF] text-[25px] text-center py-3 font-semibold">Connect with our <span
+                    class="text-[#F08A31]">Counselor</span></p>
+        </div>
+        <div class="mb-8">
+            <input
+                class="block w-full rounded border-0 p-2 bg-[#FFF] text-[#000] shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                type="text" placeholder="Name" name="name" required>
+        </div>
+        <div class="mb-8">
+            <input
+                class="block w-full rounded border-0 p-2 bg-[#FFF] text-[#000] shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                type="text" placeholder="Email" name="email" required>
+        </div>
+        <div class="mb-8">
+            <input
+                class="block w-full rounded border-0 p-2 bg-[#FFF] text-[#000] shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                type="text" placeholder="Phone" name="phone" required>
+        </div>
+        <div class="mb-8">
+            <select id="country" name="purpose" autocomplete="none"
+                class="block w-full rounded border-0 p-2 bg-[#FFF] text-[#000] shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6">
+                <option selected disabled>Qualification</option>
+                <option>10th</option>
+                <option>12th</option>
+                <option>Graduation</option>
+                <option>Post Graduation</option>
+            </select>
+        </div>
+        <div class="mb-8">
+            <select id="country" name="purpose" autocomplete="none"
+                class="block w-full rounded border-0 p-2 bg-[#FFF] text-[#000] shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6">
+                <option selected disabled>Select Course</option>
+                <option value="3D Design & Animation">3D Design & Animation</option>
+                <option value="2D Art and Animation">2D Art and Animation</option>
+                <option value="Visual Effects for Film (VFX)">Visual Effects for Film (VFX)</option>
+                <option value="Graphics & Media Design">Graphics & Media Design</option>
+                <option value="Web Designing Pro">Web Designing Pro</option>
+                <option value="Digital Marketing">Digital Marketing</option>
+            </select>
+        </div>
+        <div>
+            <button type="submit"
+                class="text-[#FFF] w-full px-5 py-2 rounded flex justify-center items-center gap-x-2 bg-gradient-to-r from-[#F08A31] to-[#B5341D]">Submit
+                <img src="./assets/icons/send.png" alt=""></button>
+        </div>
+    </form>
+</div>

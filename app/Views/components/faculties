@@ -1,0 +1,264 @@
+<section class="pt-6" id="faculties">
+    <div class="container mx-auto px-4">
+        <div class="pb-12">
+            <div class="py-5">
+                <span class="bg-gradient-to-r from-[#F08A31] to-[#B5341D] text-[#FFF] px-4 py-1.5 rounded">Industry
+                    Experts</span>
+            </div>
+            <div>
+                <h2 class="text-white text-[35px] font-semibold">Industry Experience Faculties</h2>
+                <p class="text-white">
+                    Moople faculties comprise of well seasoned professionals with extensive experience in their
+                    respective fields.<br/> They bring their production expertise and practical knowledge to the
+                    classroom, ensuring that students receive a relevant and impactful education.
+                </p>
+            </div>
+        </div>
+        <div>
+            <div id="faculties-slide" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/satyajitsamanta.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Satyajit Samanta</p>
+                                    <p class="text-[#F08A31] mb-2">3D Animation</p>
+                                    <p class="text-white pb-3">Experience - 7 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/souravburai.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Sourav Burai</p>
+                                    <p class="text-[#F08A31] mb-2">3D Animation</p>
+                                    <p class="text-white pb-3">Experience - 14 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/paveldatta.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Pavel Datta</p>
+                                    <p class="text-[#F08A31] mb-2">3D Animation</p>
+                                    <p class="text-white pb-3">Experience - 9 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/snehanshumukherjee.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Snehanshu Mukherjee</p>
+                                    <p class="text-[#F08A31] mb-2">3D Animation</p>
+                                    <p class="text-white pb-3">Experience - 20 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/riyakarmakar.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Riya Karmakar</p>
+                                    <p class="text-[#F08A31] mb-2">3D Animation</p>
+                                    <p class="text-white pb-3">Experience - 9 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/parthapratimghosh.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Partha Pratim Ghosh</p>
+                                    <p class="text-[#F08A31] mb-2">Graphics and Web</p>
+                                    <p class="text-white pb-3">Experience - 18 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/subhranilmukherjee.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Subhranil Mukherjee</p>
+                                    <p class="text-[#F08A31] mb-2">Graphics and Web</p>
+                                    <p class="text-white pb-3">Experience - 13 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/subhamsengupta.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Subham Sengupta</p>
+                                    <p class="text-[#F08A31] mb-2">Graphics and Web</p>
+                                    <p class="text-white pb-3">Experience - 7 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/gopalbarman.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Gopal Barman</p>
+                                    <p class="text-[#F08A31] mb-2">Graphics and Web</p>
+                                    <p class="text-white pb-3">Experience - 15 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/niladrighosh.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Niladri Ghosh</p>
+                                    <p class="text-[#F08A31] mb-2">VFX</p>
+                                    <p class="text-white pb-3">Experience - 4 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/atanumahata.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Atanu Mahata</p>
+                                    <p class="text-[#F08A31] mb-2">VFX</p>
+                                    <p class="text-white pb-3">Experience - 7 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/dwipdutta.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Dwip Dutta</p>
+                                    <p class="text-[#F08A31] mb-2">VFX</p>
+                                    <p class="text-white pb-3">Experience - 13 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/samirdey.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Samir Dey</p>
+                                    <p class="text-[#F08A31] mb-2">VFX</p>
+                                    <p class="text-white pb-3">Experience - 3 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/srideepsaha.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Srideep Saha</p>
+                                    <p class="text-[#F08A31] mb-2">VFX</p>
+                                    <p class="text-white pb-3">Experience - 12 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/anirudhapaul.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Anirudha Paul</p>
+                                    <p class="text-[#F08A31] mb-2">VFX</p>
+                                    <p class="text-white pb-3">Experience - 6 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/debayankundu.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Debayan Kundu</p>
+                                    <p class="text-[#F08A31] mb-2">VFX</p>
+                                    <p class="text-white pb-3">Experience - 12 years</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide relative">
+                            <div class="relative">
+                                <div>
+                                    <img class="rounded-lg" src="./assets/img/faculties/santanugoswami.jpg" alt=""
+                                        width="100%" height="100%">
+                                </div>
+                                <div
+                                    class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[transparent] to-[#000] p-3">
+                                    <p class="text-[25px] font-semibold text-white -mb-1">Santanu Goswami</p>
+                                    <p class="text-[#F08A31] mb-2">VFX</p>
+                                    <p class="text-white pb-3">Experience - 4.5 years</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

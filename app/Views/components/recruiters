@@ -1,0 +1,46 @@
+<section class="py-12" id="recruiters">
+    <div class="container mx-auto px-4 lg:ps-20">
+        <div>
+            <span class="bg-gradient-to-r from-[#F08A31] to-[#B5341D] text-[#FFF] px-4 py-1.5 rounded">Our
+                Recruiters</span>
+            <h2 class="text-[#FFF] text-[35px] font-semibold mt-3">Finest Companies recruit from us</h2>
+            <p class="text-[#FFF]">Our recruiters rely on us to provide<br> candidates who are ready to excel in the industry. Top companies trust us to provide the best talent.</p>
+        </div>
+    </div>
+    <div class="pt-8 md:ms-[20px] xl:ms-[50px]">
+        <div id="brands" class="splide brand" aria-label="Splide Basic HTML Example">
+            <div class="splide__track pb-6">
+                <div class="splide__list">
+                    <div class="splide__slide">
+                        <img class="p-3 grayscale hover:grayscale-0 rounded-[1.5rem] transition-all duration-500 ease"
+                            src="./assets/img/brands/123homepaints.jpg" alt="" width="90%" height="100%">
+                    </div>
+                    <div class="splide__slide">
+                        <img class="p-3 grayscale hover:grayscale-0 rounded-[1.5rem] transition-all duration-500 ease"
+                            src="./assets/img/brands/colorbar.jpg" alt="" width="90%" height="100%">
+                    </div>
+                    <div class="splide__slide">
+                        <img class="p-3 grayscale hover:grayscale-0 rounded-[1.5rem] transition-all duration-500 ease"
+                            src="./assets/img/brands/colorsbangla.jpg" alt="" width="90%" height="100%">
+                    </div>
+                    <div class="splide__slide">
+                        <img class="p-3 grayscale hover:grayscale-0 rounded-[1.5rem] transition-all duration-500 ease"
+                            src="./assets/img/brands/cosmos.jpg" alt="" width="90%" height="100%">
+                    </div>
+                    <div class="splide__slide">
+                        <img class="p-3 grayscale hover:grayscale-0 rounded-[1.5rem] transition-all duration-500 ease"
+                            src="./assets/img/brands/editfx.jpg" alt="" width="90%" height="100%">
+                    </div>
+                    <div class="splide__slide">
+                        <img class="p-3 grayscale hover:grayscale-0 rounded-[1.5rem] transition-all duration-500 ease"
+                            src="./assets/img/brands/gener8.jpg" alt="" width="90%" height="100%">
+                    </div>
+                    <div class="splide__slide">
+                        <img class="p-3 grayscale hover:grayscale-0 rounded-[1.5rem] transition-all duration-500 ease"
+                            src="./assets/img/brands/globsyn.jpg" alt="" width="90%" height="100%">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
